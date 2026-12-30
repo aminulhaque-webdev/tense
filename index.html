@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>12 Tenses Converter</title>
+<link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Hind+Siliguri:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+  <div class="brand"><img src="logo.png" width="191" height="46" alt="কচুয়া কারিগর পাড়া সমাজ কল্যাণ যুব সংঘ"></div>
+  <header class="intro">
+    <h1>Smart Grammar</h1>
+    <h2 lang="bn">যেকোনো বাক্যকে ১২টি কাল (Tenses)-এ রূপান্তর করুন</h2>
+    <p lang="bn">যেকোনো কালের (অতীত, বর্তমান বা ভবিষ্যৎ) একটি বাক্য লিখুন — আমরা সেটির মূল ক্রিয়া শনাক্ত করে সেটিকে ইংরেজি ও বাংলা উভয় ভাষায় বিভিন্ন কালে রূপান্তর করে দেব।</p>
+  </header>
+  <div class="top">
+    <label class="hint" for="inp" lang="bn">নিচে একটি পূর্ণ বাক্য লিখুন</label>
+    
+    <input id="inp" value="I eat rice" autocomplete="off" aria-label="Sentence" placeholder="Type any sentence">
+    <button id="go" type="button">Convert to 12 Tenses</button>
+    <p class="msg" id="msg"></p>
+  </div>
+  <div class="scroll">
+    <table>
+      <thead><tr><th class="corner"></th><th>Present</th><th>Past</th><th>Future</th></tr></thead>
+      <tbody id="body"></tbody>
+    </table>
+  </div>
+<p class="note">Write a correct statement in any tense; it is translated when you stop typing. Full Bangla translation needs internet and sends the sentences to Google. Questions and modal verbs (can, must) are not supported.</p>
+</div>
+<script src="script.js"></script>
+</body>
+</html>

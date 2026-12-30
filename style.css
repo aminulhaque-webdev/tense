@@ -1,0 +1,54 @@
+:root{--paper:#fdfdfb;--line:#cfe0f0;--ink:#1c2340;--muted:#5a6285;--accent:#c0392b;--btn:#1c2340;--btnt:#fff;--box:#fff;--hl:#fff7d6;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--paper:#1b1d27;--line:#2c3350;--ink:#e8ebff;--muted:#a3abd0;--accent:#ff8a7a;--btn:#e8ebff;--btnt:#1b1d27;--box:#242738;--hl:#2d2f1f;color-scheme:dark}}
+:root[data-theme="dark"]{--paper:#1b1d27;--line:#2c3350;--ink:#e8ebff;--muted:#a3abd0;--accent:#ff8a7a;--btn:#e8ebff;--btnt:#1b1d27;--box:#242738;--hl:#2d2f1f;color-scheme:dark}
+*{box-sizing:border-box}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:'Lato','Hind Siliguri',sans-serif;font-size:16px;
+background-image:repeating-linear-gradient(transparent 0 31px,var(--line) 31px 32px)}
+.wrap{max-width:1000px;margin:0 auto;padding:20px 14px 40px}
+.top{display:flex;flex-wrap:wrap;gap:14px;align-items:center;margin-bottom:22px}
+.lbl{font-size:24px;font-weight:700;border-bottom:3px solid var(--ink);padding:0 6px}
+input{font-family:inherit;font-size:16px;color:var(--ink);background:var(--box);border:2.5px solid var(--ink);border-radius:4px 10px 5px 9px;padding:6px 12px;min-width:240px;flex:1;max-width:420px}
+input:focus{outline:3px solid var(--accent)}
+button{font-family:inherit;font-size:16px;font-weight:700;background:var(--btn);color:var(--btnt);border:2.5px solid var(--ink);border-radius:9px 4px 10px 5px;padding:6px 22px;cursor:pointer}
+button:hover{opacity:.88}
+.msg{width:100%;color:var(--accent);font-size:16px;min-height:24px;margin:0}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;min-width:780px;table-layout:fixed;background:var(--paper)}
+th,td{border:2.5px solid var(--ink);padding:10px 12px;vertical-align:top;text-align:left}
+th{font-size:22px;text-align:center;font-weight:700}
+th.corner{width:130px;border-top-color:transparent;border-left-color:transparent;background:none}
+td.row{width:130px;font-size:20px;font-weight:700;text-align:center;vertical-align:middle}
+td.row small{display:block;font-family:'Hind Siliguri',sans-serif;font-size:19px;font-weight:500;color:var(--accent)}
+.f{color:var(--muted);font-size:14px;line-height:1.15;margin-bottom:6px}
+.e{font-size:16px;line-height:1.15;font-weight:700;margin-bottom:6px;word-break:break-word}
+.b{font-family:'Hind Siliguri',sans-serif;font-size:16px;color:var(--accent);line-height:1.4}
+td.cell:hover{background:var(--hl)}
+.note{color:var(--muted);font-size:15px;line-height:1.6;margin-top:16px;background:var(--paper);padding:6px 8px;border-radius:6px}
+@media (max-width:700px){
+body{font-size:16px}
+.wrap{padding:14px 10px 30px}
+.top{gap:10px}
+.lbl{font-size:22px}
+input{min-width:0;width:100%;max-width:none;flex:none}
+button{width:100%}
+.scroll{overflow:visible}
+thead{display:none}
+table,tbody,tr,td{display:block;width:100%;min-width:0}
+table{background:none}
+tr{margin-bottom:18px;border:2.5px solid var(--ink);border-radius:8px;overflow:hidden;background:var(--paper)}
+th,td{border:0;border-bottom:1.5px dashed var(--ink);padding:10px 12px}
+td:last-child{border-bottom:0}
+td.row{width:100%;display:flex;gap:8px;flex-wrap:wrap;align-items:baseline;justify-content:flex-start;text-align:left;background:var(--ink);color:var(--paper);font-size:19px;border-bottom:0}
+td.row small{display:inline;color:inherit;opacity:.85}
+td.cell::before{content:attr(data-label);display:block;font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:var(--accent);margin-bottom:4px}
+}
+.brand{display:flex;justify-content:center;margin-bottom:18px}
+.brand img{display:block;box-sizing:content-box;max-width:calc(100% - 24px);height:auto;background:#fff;padding:8px 12px;border:2.5px solid var(--ink);border-radius:9px 4px 10px 5px}
+.intro{text-align:center;background:var(--paper);border-radius:8px;padding:8px 10px;margin:0 auto 20px;max-width:720px;font-family:'Hind Siliguri','Lato',sans-serif}
+.intro h1{font-family:'Lato',sans-serif;font-size:34px;line-height:1.2;margin:0 0 6px}
+.intro h2{font-size:21px;line-height:1.4;margin:0 0 8px;color:var(--accent)}
+.intro p{font-size:16px;line-height:1.7;margin:0;color:var(--muted)}
+.top{justify-content:center}
+.hint{width:100%;text-align:center;font-family:'Hind Siliguri','Lato',sans-serif;font-size:19px;font-weight:700;line-height:1.5;background:var(--paper)}
